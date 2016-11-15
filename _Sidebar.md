@@ -3,6 +3,7 @@
 **GEL/XOG**
 
 **BBDD**
+[[SQL Path Departamento]]
 
 **Hojas de tiempo**
 
