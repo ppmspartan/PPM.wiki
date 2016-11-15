@@ -1,3 +1,5 @@
+
+
 `select b.obs_PATH from prj_obs_associations dept,departments d,
 (SELECT uni.id AS obs_id , SYS_CONNECT_BY_PATH(uni.name, '/') AS obs_PATH 
 FROM prj_obs_units uni
