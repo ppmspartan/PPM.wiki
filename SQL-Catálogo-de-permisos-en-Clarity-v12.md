@@ -1,4 +1,5 @@
-`with x as (SELECT C.ID`
+```bash
+with x as (SELECT C.ID`
  `, C.CODE`
  `, C.RIGHT_CODE`
  `, NLS.NAME`
@@ -23,4 +24,5 @@
 `INNER JOIN CMN_SEC_GROUPS_V SG2 ON sg.id = sg2.id AND sg2.language_code = 'es'`
 `WHERE sg.language_code ='en'`
 `AND SG.RIGHT_TYPE IS NOT NULL`
-`order by x.NAME, SG.GROUP_NAME`
+`order by x.NAME, SG.GROUP_NAME
+```
