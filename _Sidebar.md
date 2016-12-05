@@ -24,3 +24,4 @@
 **Objeto portfolio**
 
 **Reporting**
+* [[Jaspersoft- Parámetros en cascada|Jaspersoft--Parametros-en-casacada]]
