@@ -15,13 +15,13 @@
 
 **Time Slices**
 
-**Project Object**
+**Object: Project**
 
-**Incident Object**
+**Object: Incident**
 
-**Idea Object**
+**Object: Idea**
 
-**Porstfolio Object**
+**Object: Portfolio**
 
 **Reporting**
 * [[Jaspersoft- Cascading parameters|Jaspersoft--Parametros-en-casacada]]
