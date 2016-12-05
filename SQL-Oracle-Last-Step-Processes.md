@@ -1,4 +1,5 @@
-```-- Procesos asociados a proyectos con su ultimo paso.
+```
+-- Procesos asociados a proyectos con su ultimo paso.
 with procesos as (
 select
 inv.id inv_id, rp.id rp_id, max(rs.start_date) fecha
@@ -60,4 +61,5 @@ rs.start_date as step_start, rs.end_date as step_end
 -- condiciones de filtro:
    and upper(crs.name) != upper(l.name)
    and inv.odf_object_code = 'project'
-   and upper(cdp.name) like '%MUM%'```
+   and upper(cdp.name) like '%MUM%'
+```
