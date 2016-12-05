@@ -61,5 +61,5 @@ rs.start_date as step_start, rs.end_date as step_end
 -- condiciones de filtro:
    and upper(crs.name) != upper(l.name)
    and inv.odf_object_code = 'project'
-   and upper(cdp.name) like '%MUM%'
+   and upper(cdp.name) like '%<any name>%'
 ```
