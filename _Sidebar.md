@@ -3,7 +3,8 @@
 **GEL/XOG**
 
 **BBDD/Queries/Updates**
-* [[Query-Department Path|SQL---Path-Departamento]]
+* [[Query-Oracle-Department Path|SQL---Path-Departamento]]
+* [[Query-Oracle-Rights Catalog v12|SQL---Query-Oracle-Rights-Catalog-CA-Clarity-v12]]
 
 **Timesheets**
 
