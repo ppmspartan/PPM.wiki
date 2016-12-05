@@ -17,6 +17,7 @@
 **Time Slices**
 
 **Object: Project**
+* [[Project Load from Excel Considerations (Spanish)|Project-Load-from-Excel-Considerations-(Spanish)]]
 
 **Object: Incident**
 
