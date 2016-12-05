@@ -3,7 +3,7 @@
 **GEL/XOG**
 
 **BBDD/Queries/Updates**
-* [[Query Department Path|SQL---Path-Departamento]]
+* [[Query-Department Path|SQL---Path-Departamento]]
 
 **Hojas de tiempo**
 
