@@ -15,6 +15,7 @@
 **Security**
 
 **Time Slices**
+* [[Time Slices Definition|Time-Slices-Definition]]
 
 **Object: Project**
 * [[Project Load from Excel Considerations (Spanish)|Project-Load-from-Excel-Considerations-(Spanish)]]
