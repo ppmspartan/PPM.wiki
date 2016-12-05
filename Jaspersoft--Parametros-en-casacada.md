@@ -1,0 +1,1 @@
+[Cascading Filters on an Ad Hoc View](http://community.jaspersoft.com/documentation/jasperreports-server-user-guide/adding-input-controls#adding_reports_3864650317_1007993)
