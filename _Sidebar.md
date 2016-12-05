@@ -7,21 +7,21 @@
 
 **Hojas de tiempo**
 
-**Procesos**
+**Processes**
 
 **Jobs**
 
-**Seguridad**
+**Security**
 
 **Time Slices**
 
-**Objeto proyecto**
+**Project Object**
 
-**Objeto incidente**
+**Incident Object**
 
-**Objeto idea**
+**Idea Object**
 
-**Objeto portfolio**
+**Porstfolio Object**
 
 **Reporting**
-* [[Jaspersoft- Parámetros en cascada|Jaspersoft--Parametros-en-casacada]]
+* [[Jaspersoft- Cascading parameters|Jaspersoft--Parametros-en-casacada]]
