@@ -5,7 +5,7 @@
 **BBDD/Queries/Updates**
 * [[Query-Department Path|SQL---Path-Departamento]]
 
-**Hojas de tiempo**
+**Timesheets**
 
 **Processes**
 
