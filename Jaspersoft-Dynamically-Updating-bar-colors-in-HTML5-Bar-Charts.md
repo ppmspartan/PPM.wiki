@@ -1,0 +1,1 @@
+http://community.jaspersoft.com/wiki/dynamically-updating-bar-colors-html5-bar-charts
